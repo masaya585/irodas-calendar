@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-11-29T02:04:19.768495+09:00",
+  "updated_at": "2026-11-29T02:57:46.949601+09:00",
   "source": "irodas",
   "slots": [
-    {
-      "date": "2026-11-30",
-      "time": "11:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
     {
       "date": "2026-11-30",
       "time": "13:00",
