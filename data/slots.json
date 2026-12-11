@@ -1,28 +1,7 @@
 {
-  "updated_at": "2026-12-11T15:53:15.579162+09:00",
+  "updated_at": "2026-12-11T18:11:32.743721+09:00",
   "source": "irodas",
   "slots": [
-    {
-      "date": "2026-12-14",
-      "time": "10:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "12:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "13:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
     {
       "date": "2026-12-14",
       "time": "14:00",
