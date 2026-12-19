@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:21:46.787910+09:00",
+  "updated_at": "2026-12-19T16:58:26.160285+09:00",
   "source": "irodas",
   "slots": [
     {
@@ -18,13 +18,6 @@
     },
     {
       "date": "2026-12-22",
-      "time": "11:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
-    {
-      "date": "2026-12-22",
       "time": "13:00",
       "title": "就活サポート面談",
       "available": true,
@@ -45,27 +38,6 @@
       "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
     },
     {
-      "date": "2026-12-22",
-      "time": "17:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "10:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "11:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
-    {
       "date": "2026-12-23",
       "time": "15:00",
       "title": "就活サポート面談",
@@ -82,13 +54,6 @@
     {
       "date": "2026-12-23",
       "time": "17:00",
-      "title": "就活サポート面談",
-      "available": true,
-      "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
-    },
-    {
-      "date": "2026-12-24",
-      "time": "10:00",
       "title": "就活サポート面談",
       "available": true,
       "url": "https://form.irodas.com/member/partner-call?dai_marketing=ds&chu_marketing=tre"
